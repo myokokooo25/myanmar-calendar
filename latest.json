@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
-  "apk": "https://github.com/myokokooo25/myanmar-calendar/releases/download/v1.2.0/MyanmarCalendar-1.2.0.apk",
-  "sha256": "c767b243b165678c2badc3a31033faca266ca38d0e025ea70202b9191cf92f8c",
-  "notes": "Widget ပုံစံသစ်၊ တစ်လလုံး widget နှင့် အလိုအလျောက် update"
+  "versionCode": 5,
+  "versionName": "1.2.1",
+  "apk": "https://github.com/myokokooo25/myanmar-calendar/releases/download/v1.2.1/MyanmarCalendar-1.2.1.apk",
+  "sha256": "de1a0511ebaadf3463515c17e66067161cdacf0cbd9b265745af2d66b44ed555",
+  "notes": "Widget ရွေးသည့်နေရာတွင် ပုံအစစ် မြင်ရပါပြီ"
 }
