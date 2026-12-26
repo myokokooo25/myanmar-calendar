@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
-  "apk": "https://github.com/myokokooo25/myanmar-calendar/releases/download/v1.2.1/MyanmarCalendar-1.2.1.apk",
-  "sha256": "de1a0511ebaadf3463515c17e66067161cdacf0cbd9b265745af2d66b44ed555",
-  "notes": "Widget ရွေးသည့်နေရာတွင် ပုံအစစ် မြင်ရပါပြီ"
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "apk": "https://github.com/myokokooo25/myanmar-calendar/releases/download/v1.3.0/MyanmarCalendar-1.3.0.apk",
+  "sha256": "fcf5d4d407ebb18a3434c9bc41a8c149be870775e1c23029129403341b442faa",
+  "notes": "App ပုံစံ ၂ မျိုး ရွေးနိုင်ပါပြီ - မူလ နှင့် Light"
 }
